@@ -29,16 +29,6 @@ As of this writing, Kapacitor has agents implemented in Go and Python that take 
 For this algorithm, we will be using the Python agent.
 
 
-
-# How to integrate this?
-In order to configure Kapacitor for our UDF, we need to add this snippet in the file called 
-kapacitor.conf
-to your Kapacitor configuration file (typically located at /etc/kapacitor/kapacitor.conf).In the configuration we called the function tTest. That is also how we will reference it in the TICKscript.
-
-Notice that our Python script imported the Agent object, and we set the PYTHONPATH in the configuration. 
-Clone the Kapacitor source into the tmp dir so we can point the PYTHONPATH at the necessary python code. 
-This is typically overkill since it’s just two Python files, but it makes it easy to follow.
-
 # How does the algorithm work in details?
 ![](https://github.com/nsalhab/Tick-T-Test-AAD-UDF/blob/master/images/t-welch.png)
 
@@ -68,3 +58,21 @@ where
 H0 = the null hypothesis,
 μ1 = the mean of population 1, and
 μ2 = the mean of population 2.
+
+
+# Installation
+## Prerequisites
+
+1- We assume that you have already installed the TICK stack from its [influxdata](influxdata.com/).
+If not,
+a quick way to get you started is to install it in a sandbox as elaborated [influxdata-sandbox](https://github.com/influxdata/sandbox).
+2- The script requires python to be installed in your system, too.
+
+## How to integrate this module?
+In order to configure Kapacitor for our UDF, we need to add this snippet in the file called 
+kapacitor.conf
+to your Kapacitor configuration file (typically located at /etc/kapacitor/kapacitor.conf).In the configuration we called the function tTest. That is also how we will reference it in the TICKscript.
+
+Notice that our Python script imported the Agent object, and we set the PYTHONPATH in the configuration. 
+Clone the Kapacitor source into the tmp dir so we can point the PYTHONPATH at the necessary python code. 
+This is typically overkill since it’s just two Python files, but it makes it easy to follow.
