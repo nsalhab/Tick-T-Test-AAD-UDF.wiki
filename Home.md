@@ -39,7 +39,7 @@ Notice that our Python script imported the Agent object, and we set the PYTHONPA
 Clone the Kapacitor source into the tmp dir so we can point the PYTHONPATH at the necessary python code. 
 This is typically overkill since it’s just two Python files, but it makes it easy to follow.
 
-# How does this work?
+# How does the algorithm work in details?
 ![](https://github.com/nsalhab/Tick-T-Test-AAD-UDF/blob/master/images/t-welch.png)
 
 // We define a constant alpha to denote the desired significance level.
