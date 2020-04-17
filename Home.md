@@ -63,10 +63,9 @@ H0 = the null hypothesis,
 # Installation
 ## Prerequisites
 
-1- We assume that you have already installed the TICK stack from its [influxdata](influxdata.com/).
-If not,
-a quick way to get you started is to install it in a sandbox as elaborated [influxdata-sandbox](https://github.com/influxdata/sandbox).
-2- The script requires python to be installed in your system, too.
+1. We assume that you have already installed the TICK stack from its [influxdata](influxdata.com/).
+If not, a quick way to get you started is to install it in a sandbox as elaborated [influxdata-sandbox](https://github.com/influxdata/sandbox).
+2. The script requires python to be installed in your system, too.
 
 ## How to integrate this module?
 In order to configure Kapacitor for our UDF, we need to add this snippet in the file called 
